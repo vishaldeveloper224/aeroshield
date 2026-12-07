@@ -21,8 +21,6 @@ ADMIN-MASTER-KEY
    ```
 4. Click **Verify & Open Dashboard** — all antivirus and system utility features will be unlocked permanently with no expiry.
 
-> **Alternative:** Logged-in users can also click **Claim 2-Day Free Trial Key** on the activation screen to generate a temporary `FREE-XXXX-XXXX` trial key.
-
 ---
 
 ## 📦 Download & Install (Windows `.exe`)
@@ -31,10 +29,6 @@ Pre-built Windows executables are included in the [`release/`](./release) folder
 
 - **Installer (Recommended):** [`release/AeroShield Antivirus Setup 0.0.0.exe`](./release/AeroShield%20Antivirus%20Setup%200.0.0.exe) — Installs AeroShield Antivirus on your Windows PC.
 - **Portable Version:** [`release/AeroShield Antivirus 0.0.0.exe`](./release/AeroShield%20Antivirus%200.0.0.exe) — Run directly without installation.
-
-> **Note for GitHub Hosting:** Each `.exe` file is ~108 MB, which exceeds GitHub's standard 100 MB per-file push limit. When uploading to GitHub:
-> - **Option A (Recommended):** Push the source code to your repository and attach the `.exe` files from `release/` under **GitHub Releases**.
-> - **Option B:** Use **Git LFS** (`git lfs install`) — a `.gitattributes` file tracking `*.exe` is already included in this folder.
 
 ---
 
